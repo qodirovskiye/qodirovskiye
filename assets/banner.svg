@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="title desc">
+  <title id="title">Muhammadjon Qodirov</title>
+  <desc id="desc">Data Science, Applied AI, building for the real world</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081b27"/><stop offset="1" stop-color="#123b3e"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#68dacb"/><stop offset="1" stop-color="#ccf5e3" stop-opacity=".15"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#7fd3c6" stroke-opacity=".09"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="998" height="258" rx="20" fill="url(#bg)" stroke="#32635e"/>
+  <rect x="2" y="2" width="996" height="256" rx="19" fill="url(#grid)"/>
+  <g fill="none" stroke="#62c7bb" stroke-opacity=".22" stroke-width="1.5">
+    <path d="M754 33l84 27 96-5-67 76 68 72-132 13-82-70 33-113z M838 60l29 71-64 85 M754 33l113 98-146 15 M934 55l1 148"/>
+    <circle cx="754" cy="33" r="4"/><circle cx="838" cy="60" r="4"/><circle cx="934" cy="55" r="4"/><circle cx="867" cy="131" r="6"/><circle cx="935" cy="203" r="4"/><circle cx="803" cy="216" r="4"/><circle cx="721" cy="146" r="4"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <circle cx="54" cy="47" r="5" fill="#68dacb"/><text x="70" y="52" fill="#9fdbd4" font-size="15" letter-spacing="2">SHENZHEN / DUSHANBE</text>
+    <text x="48" y="125" font-size="48" font-weight="700" fill="#f3faf9" letter-spacing="-2">Muhammadjon Qodirov</text>
+    <text x="50" y="164" font-size="21" fill="#a6e8d8" letter-spacing=".5">Data Science · Applied AI · Engineering</text>
+    <path d="M50 187H610" stroke="url(#line)" stroke-width="1.5"/><text x="50" y="219" fill="#b7cccf" font-size="16">Building for the real world.</text>
+  </g>
+</svg>
